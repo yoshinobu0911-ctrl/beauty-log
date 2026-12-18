@@ -1,0 +1,121 @@
+
+
+
+/* 見出し、本文、ボタン、囲みは元記事の style4204.css を共用。 */
+main {
+  padding-inline: min(5.333%, 75px);
+  user-select: text;
+  -webkit-user-select: text;
+}
+main p { line-break: strict; }
+h1 span, .phrase { display: inline-block; }
+h2 { text-wrap: balance; }
+.mobile { display: none; }
+@media (max-width: 639px) {
+  h1 { font-size: clamp(1.8rem, 5.7vw, 2.2rem); }
+  .mobile { display: inline; }
+}
+main img, main video { width: 100%; height: auto; }
+main a.textlink { text-underline-offset: .15em; }
+figure { position: relative; }
+figure img { margin-bottom: 0; }
+.note-small { color: #70696b; font-size: 1.2rem; }
+
+.lead-photo { margin-bottom: .5rem; }
+.lead-photo img { aspect-ratio: 600 / 423; object-fit: cover; object-position: 50% 43%; }
+.lead-photo figcaption,
+.callout {
+  position: absolute;
+  color: #ff3380;
+  font-size: clamp(2.2rem, 6.3vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.3;
+  -webkit-text-stroke: .23em white;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 6px #74402044;
+}
+.lead-photo figcaption { bottom: 4.2%; right: 4%; }
+.story-note { margin-bottom: 2rem; }
+.angles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+.angles figure { margin: 0; }
+.angles figcaption {
+  padding: .25em;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  background: #fff1f5;
+  color: #77324a;
+}
+
+/* 印の中心が画面幅によらず写真上の同じ位置に来るようにする。 */
+.closeup { max-width: 408px; margin: 0 auto .6rem; container-type: inline-size; }
+.callout {
+  display: flex;
+  align-items: center;
+  transform: translate(-100%, -50%);
+  font-size: clamp(1.4rem, 5cqw, 2.2rem);
+  color: #de1824;
+  white-space: nowrap;
+}
+.callout::before, .callout::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+}
+.callout::before {
+  order: 1;
+  width: var(--line);
+  height: 3px;
+  margin-left: .25em;
+  background: currentColor;
+  box-shadow: 0 0 0 2px white;
+}
+.callout::after {
+  order: 2;
+  width: var(--ring);
+  height: var(--ring);
+  border: 3px solid;
+  box-shadow: 0 0 0 2px white, inset 0 0 0 2px white;
+  border-radius: 50%;
+}
+.wrinkle { left: 48%; top: 64%; --line: 8cqw; --ring: 18cqw; }
+.spot { left: 90.5%; top: 33.5%; --line: 7cqw; --ring: 14cqw; }
+.closeup + .note-small { margin-bottom: 2.6rem; }
+
+.effects { max-width: 391px; margin: 0 auto; }
+main .review-intro { margin-bottom: 3.6rem; }
+main .review li { margin-bottom: 3.6rem; }
+main .review li:last-child { margin-bottom: 1rem; }
+main .review li p { font-size: 1.5rem; line-height: 1.65; }
+main .review li p.review-source { font-size: 1.2rem; color: #70696b; }
+.review-source a:link, .review-source a:visited {
+  color: #635154;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.terms {
+  font-size: 1.45rem;
+  line-height: 1.65;
+  background: #fff7fa;
+  padding: 1em;
+  border-block: 2px dotted #fb91af;
+  margin-bottom: 2.8rem;
+}
+.terms dt { font-weight: bold; color: #bf1d5a; }
+.terms dd + dt { margin-top: .7em; }
+.henkin { position: relative; margin-bottom: 1.2rem; }
+.henkin .henkin__label { position: absolute; left: 8.9%; top: 22.2%; width: 73.3%; }
+.guarantee { font-size: 1.3rem; line-height: 1.6; }
+.writer-box { margin: 0 auto 1.6rem; }
+.button span.title { font-size: clamp(2rem, 6vw, 2.4rem); }
+
+@media (prefers-reduced-motion: reduce) {
+  .button.button-style01::before { animation: none; }
+}
+

@@ -1,0 +1,288 @@
+/* 4150kamika（KAMIKA 白髪訴求の記事LP）専用。元の HTML に入っていた CSS をまとめたもの */
+
+/* ===== 土台（元のまま） ===== */
+html{font-family:sans-serif;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0;word-wrap:break-word}article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block;vertical-align:baseline}audio:not([controls]){display:none;height:0}[hidden],template{display:none}a{background-color:transparent}a:active,a:hover{outline:0}abbr[title]{border-bottom:1px dotted}b,strong{font-weight:700}dfn{font-style:italic}h1{font-size:2em;margin:.67em 0}mark{background:#ff0;color:#000}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sup{top:-.5em}sub{bottom:-.25em}img{border:0}svg:not(:root){overflow:hidden}figure{margin:0}hr{-moz-box-sizing:content-box;box-sizing:content-box;height:0}pre{overflow:auto}code,kbd,pre,samp{font-family:monospace,monospace;font-size:1em}button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0}button{overflow:visible}button,select{text-transform:none}button,html input[type="button"],/* 1 */
+body{font-size:17px;background-color:#F4F4F4;}@media screen and (min-width: 920px){body{width:620px;margin:0 auto}}body .article-header-wrapper img{max-width:100%}body .article-body{position:relative;font-size:17px;line-height:1.8;padding:15px 20px;background-color:#ffffff}body .article-body span,body .article-body p,body .article-body div,body .article-body h1,body .article-body h2,body .article-body h3,body .article-body h4,body .article-body h5,body .article-body h6{max-width:100%}body .article-body .sb-font-bold{font-weight:bold}body .article-body .sb-color-black{color:#000}body .article-body .sb-color-red{color:#ff0000}body .article-body .sb-color-blue{color:#0000ff}body .article-body .sb-align-left{display:block;text-align:left}body .article-body .sb-align-center{display:block;text-align:center}body .article-body .sb-align-right{display:block;text-align:right}body .article-body .sb-bg-gray{background:linear-gradient(to right, #eee 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #eee 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-white{background:linear-gradient(to right, #fff 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #fff 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-black{background:linear-gradient(to right, #000 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #000 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-red{background:linear-gradient(to right, red 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, red 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-green{background:linear-gradient(to right, lime 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, lime 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-yellow{background:linear-gradient(to right, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-bg-blue{background:linear-gradient(to right, blue 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, blue 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out;background-position:bottom 0 right 100%}body .article-body .sb-fs-10{font-size:10px}body .article-body .sb-fs-13{font-size:13px}body .article-body .sb-fs-15{font-size:15px}body .article-body .sb-fs-17{font-size:17px}body .article-body .sb-fs-19{font-size:19px}body .article-body .sb-fs-21{font-size:21px}body .article-body .sb-fs-23{font-size:23px}body .article-body .sb-fs-25{font-size:25px}body .article-body .sb-fs-27{font-size:27px}body .article-body .sb-fs-29{font-size:29px}body .article-body h2{font-size:27px;margin:0}body .article-body p{margin:0}body .article-body a{text-decoration:underline;color:#4682b4}body .article-body iframe{display:block;max-width:100%;margin-top:20px !important;margin-bottom:20px !important}body .article-body video{display:block;max-width:100%;margin-top:20px !important;margin-bottom:20px !important}body .article-body video:not(.lazyload){height:auto !important}body .article-body img:not(.lazyload){height:auto !important}body .article-body img{display:block;max-width:100%;margin-top:20px !important;margin-bottom:20px !important}body .article-body img.sb-fl{float:left;margin-right:10px}body .article-body img.sb-fc{display:block;float:none;margin:0 auto}body .article-body img.sb-fr{float:right;margin-left:10px}body .article-body img.sb-img-move-side{animation:sb_img_move_side 1s ease-in-out infinite alternate !important}@keyframes sb_img_move_side{0%{transform:translateX(-5px)}100%{transform:translateX(5px)}}body .article-body .sb-bg-gum-marker,body .article-body .sb-bg-gum-marker-animated{background:linear-gradient(to right, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.animated,body .article-body .sb-bg-gum-marker-animated.animated{background-position:bottom 0 right 100% !important}body .article-body .sb-bg-gum-marker.sb-bg-gray,body .article-body .sb-bg-gum-marker-animated.sb-bg-gray{background:linear-gradient(to right, #eee 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #eee 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-gray.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-gray.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-white,body .article-body .sb-bg-gum-marker-animated.sb-bg-white{background:linear-gradient(to right, #fff 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #fff 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-white.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-white.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-black,body .article-body .sb-bg-gum-marker-animated.sb-bg-black{background:linear-gradient(to right, #000 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #000 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-black.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-black.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-red,body .article-body .sb-bg-gum-marker-animated.sb-bg-red{background:linear-gradient(to right, red 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, red 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-red.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-red.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-green,body .article-body .sb-bg-gum-marker-animated.sb-bg-green{background:linear-gradient(to right, lime 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, lime 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-green.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-green.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-yellow,body .article-body .sb-bg-gum-marker-animated.sb-bg-yellow{background:linear-gradient(to right, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, #ffee57 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-yellow.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-yellow.animated{background-position:bottom 0 right 100%}body .article-body .sb-bg-gum-marker.sb-bg-blue,body .article-body .sb-bg-gum-marker-animated.sb-bg-blue{background:linear-gradient(to right, blue 50%, transparent 50%) 100% 0%/200% 70% no-repeat;background:-webkit-linear-gradient(left, blue 50%, transparent 50%) 100% 0%/200% 70% no-repeat;transition:background-position 1s ease-out;-webkit-transition:background-position 1s ease-out}body .article-body .sb-bg-gum-marker.sb-bg-blue.animated,body .article-body .sb-bg-gum-marker-animated.sb-bg-blue.animated{background-position:bottom 0 right 100%}body .article-body .article-body-comment{display:table;margin-bottom:1.5em;padding-bottom:1em;width:100% !important;max-width:100% !important}body .article-body .article-body-comment .comment-image,body .article-body .article-body-comment .comment-content{display:table-cell;vertical-align:top}body .article-body .article-body-comment .comment-image{padding-right:1em}body .article-body .article-body-comment .comment-image>img{display:block;height:auto;max-width:none;margin-top:0 !important;margin-bottom:0 !important}body .article-body .article-body-comment .comment-content{width:100%}body .article-body .article-body-comment .comment-content .comment-title{font-size:1em;margin:0 0 0.5em 0;font-weight:bold}body .article-body .article-body-comment .comment-content p{line-height:1.5em;margin-bottom:0.5em}body .article-body .article-body-comment .comment-content p.comment-detail{color:rgba(51,51,51,0.5);font-size:0.9em;font-style:italic}body .article-body .sb-custom img{display:block !important}body .article-body .sb-form iframe{height:0;margin:0 auto !important}
+
+/* ===== この記事の設定（元のまま） ===== */
+body {
+}
+  .article-body {
+    font-size: 17px !important;
+    font-family: Hiragino Sans, Arial, sans-serif !important;
+    color: #000000 !important;
+    line-height: 1.8 !important;
+    padding-top: 15px !important;
+    padding-bottom: 15px !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+}
+  body .article-body iframe {
+}
+        body .article-body img {
+        display: unset !important;
+          margin-top: 0px !important;
+          margin-bottom: 0px !important;
+      }
+        body .article-body video {
+        display: unset !important;
+      }
+        body .article-body .sb-custom  {
+          font-size: 17px !important;
+          font-family: Hiragino Sans, Arial, sans-serif !important;
+          color: #000000 !important;
+          line-height: 1.8 !important;
+      }
+        body .article-body .sb-custom img {
+          margin-top: 0px !important;
+          margin-bottom: 0px !important;
+      }
+
+/* ===== 見出し・囲み・吹き出しなどの部品（元のまま） ===== */
+#sb-part-1916.sb-custom-part-llonop47s37pz3wth4k h2 {
+  /*文字サイズ*/
+  font-size: 18px;
+  /*文字の色*/
+  color: #000;
+  /*文字の太さ。太字はbold、標準の太さはnormal*/
+  font-weight: normal;
+  /*水平方向の字間のスペース*/
+  letter-spacing: 0.05em;
+}
+
+#sb-part-1916.sb-custom-part-llonop47s37pz3wth4k h2:after {
+  content: "";
+  display: block;
+  /*グラデーション線の太さ*/
+  height: 3px;
+  /*下線グラデーションの色を変更する場合は、以下２行のrgb( )内の数値を変更
+  r=Red、g=Green、b=Blue、数値は0から255まで*/
+  background: -webkit-linear-gradient(to right, rgb(240, 154, 132), transparent);
+  background: linear-gradient(to right, rgb(240, 154, 132), transparent);
+}
+
+#sb-part-6966.sb-custom-part-llohiuq65xeg4vl2xi8 .border-box {
+  border: 5px solid #FAF0E6;
+  /* 枠線の太さと色を指定 */
+  padding: 10px;
+  /* 枠線とコンテンツの間の余白を指定 */
+  width: 800px;
+  /* 枠の幅を指定 */
+}
+
+#sb-part-3244.sb-custom-part-llohjzdmu6qaramu3h h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-3244.sb-custom-part-llohndeb0nq56njmb1ha h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-10924.sb-custom-part-llohu8fzklb7l2x0evg .border-box {
+  border: 5px solid #FAF0E6;
+  /* 枠線の太さを5ピクセルに変更 */
+  padding: 10px;
+  width: 800px;
+}
+
+#sb-part-10927.sb-custom-part-llone9uaxzegvcrcskb h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-10927.sb-custom-part-llonhxoebjqy6g9hzm6 h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-10927.sb-custom-part-llonk8xgnt3fo935j8 h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-3244.sb-custom-part-llonlgsquighuw5xnt h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-10927.sb-custom-part-llonn2gqusqy8qkoh6 h2 {
+  font-size: 1.3em;
+  border-bottom: 1px solid #999;
+  border-left: 6px solid #f9afe3;
+  line-height: 1.4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 0 0 10px 15px;
+  margin: 30px 0 30px;
+}
+
+#sb-part-2473.sb-custom-part-lj7yu1hs0yb4cibweff9 hr {
+  /*上下の余白も含めた全体の高さ*/
+  height: 50px;
+  position: relative;
+  border: none;
+}
+
+#sb-part-2473.sb-custom-part-lj7yu1hs0yb4cibweff9 hr:before {
+  /*横幅*/
+  width: 100%;
+  /*線の種類*/
+  border-style: solid;
+  /*線の色*/
+  border-color: #979797;
+  /*線の太さは１番目の数値を変更*/
+  border-width: 2px 0 0 0;
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translatex(-50%);
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .balloon {
+  width: 100%;
+  /*周りの余白。上下｜左右*/
+  margin: 1.5em 0;
+  overflow: hidden;
+  display: flex;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .chatting {
+  /*吹き出しの幅を変更する場合、下記autoを削除して20%から100%の値を指定してください*/
+  width: auto;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .faceicon {
+  flex-basis: 55px;
+  flex-shrink: 0;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .faceicon img {
+  width: 55px;
+  max-width: 55px;
+  height: 55px !important;
+  object-fit: cover;
+  /*画像周りの線。線の種類｜線の太さ｜線の色*/
+  border: solid 3px #d7ebfe;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .name {
+  /*アイコン名の文字サイズ*/
+  font-size: 10px;
+  /*アイコン名の文字の色*/
+  color: #808080;
+  text-align: center;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .says {
+  display: block;
+  position: relative;
+  margin: 0 0 0 20px;
+  padding: 10px;
+  border-radius: 10pt;
+  /*ボーダーの色を調整できます、下の.says:afterのborder-rightと色を合わせてください*/
+  border: 3px solid #FFC0CB;
+  /*吹き出しの背景色*/
+  background: #fff;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .says:before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: -20px;
+  margin-top: -10px;
+  border: 10px solid transparent;
+  border-right: 10px solid #FFF;
+  z-index: 2;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .says:after {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: -28px;
+  margin-top: -14px;
+  border: 14px solid transparent;
+  /*ボーダーの色を下記カラーコードで調整できます*/
+  border-right: 14px solid #FFC0CB;
+  z-index: 1;
+}
+
+#sb-part-1403.sb-custom-part-ljf5jc86xezfaatokp .says p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: -0.01em;
+}
+
+/* ===== beauty-log.jp のヘッダー・フッター（style4216.css と同じ見た目） ===== */
+.site-header {
+  position: fixed;
+  left: 0;
+  z-index: 30;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 0;
+  border-top: #fb7698 2px solid;
+  background: linear-gradient(to right, #f3ebee 0%, #fff 25%, #fff 75%, #f3ebee 100%);
+  box-shadow: 0 1px 16px rgba(0, 0, 0, 0.34);
+  opacity: 0.8;
+  text-align: center;
+}
+.site-header .logo { margin: 0; }
+.site-header .logo a {
+  display: inline-block;
+  padding: 2px 10px;
+  color: #e50055;
+  font-family: 'Buenard', Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-decoration: none;
+}
+main { padding-top: 50px; overflow: hidden; } /* ボタンの光る輪が画面の横へはみ出さないように */
+.site-footer { color: #fff; background-color: #f597b8; }
+.site-footer .site-footer-inner { padding: 15px 5.333%; text-align: right; }
+.site-footer .copyright { font-size: 10px; }
+.article-body .border-box { box-sizing: border-box; } /* 囲み枠の右の線が画面の外へ出ないように */

@@ -1,0 +1,49 @@
+/* ===== beauty-log.jp のヘッダー・フッター（style4216.css と同じ見た目） ===== */
+.site-header {
+  position: fixed;
+  left: 0;
+  z-index: 30;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 0;
+  border-top: #fb7698 2px solid;
+  background: linear-gradient(to right, #f3ebee 0%, #fff 25%, #fff 75%, #f3ebee 100%);
+  box-shadow: 0 1px 16px rgba(0, 0, 0, 0.34);
+  opacity: 0.8;
+  text-align: center;
+}
+.site-header .logo { margin: 0; }
+.site-header .logo a {
+  display: inline-block;
+  padding: 2px 10px;
+  color: #e50055;
+  font-family: 'Buenard', Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-decoration: none;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  background: none;
+}
+main { padding-top: 50px; overflow: hidden; } /* ボタンの光る輪が画面の横へはみ出さないように */
+.site-footer { color: #fff; background-color: #f597b8; }
+.site-footer .site-footer-inner { padding: 15px 5.333%; text-align: right; }
+.site-footer .copyright { font-size: 10px; }
+.site-footer .site-footer-inner a { display: inline-block; margin: 0 0 6px 12px; color: #fff; font-size: 11px; }
+
+/* ===== 元ファイルが無い画像の枠 ===== */
+.repro-missing { display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 110px; margin-bottom: 1rem; padding: 10px; border: 2px dashed #f3b5c7; border-radius: 6px; background: #fff8fa; color: #845c6b; font-size: 11px; font-weight: normal; line-height: 1.5; text-align: center; text-decoration: none; word-break: break-all; }
+.repro-missing b { color: #c2577a; font-size: 12px; }
+.pic-area .repro-missing { min-height: 80px; }
+
+/* ===== 横に送る写真（スライダー）は、見比べやすいように並べて出す ===== */
+.sliderThumb, .slider { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
+.thumb { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 0 0 1.6rem; padding: 0; list-style: none; }
+.thumb .repro-missing { min-height: 60px; padding: 4px; }
+.thumb .repro-missing span { display: none; }
+.thumb .repro-missing b { font-size: 9px; }
+.popup-area { display: none; }
+main img, main video { max-width: 100%; }

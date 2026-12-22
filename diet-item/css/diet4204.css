@@ -1,0 +1,494 @@
+@charset "UTF-8";
+/* diet4204.css
+   style4204.css の後に読み込む追加・上書きスタイル */
+
+/* ==========================================================
+   注釈・PR表記
+   ========================================================== */
+.note-small { font-size: 10px; color: #A9A9A9; }
+.pr-label { font-size: 10px; color: #A9A9A9; line-height: 1.5; font-weight: normal; }
+
+main span.note-small {
+  vertical-align: 0.4em;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+/* ==========================================================
+   レイアウト（スマホ基準／PCは記事幅640px）
+   ========================================================== */
+html {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+  overflow-wrap: break-word;
+}
+
+main {
+  max-width: 640px;
+  padding: 64px min(5.333%, 24px) 36px;
+}
+
+.site-footer .site-footer-inner {
+  max-width: 640px;
+  box-sizing: border-box;
+  padding-left: min(5.333%, 24px);
+  padding-right: min(5.333%, 24px);
+}
+
+section {
+  padding-bottom: 2.8rem;
+}
+
+/* ==========================================================
+   本文・見出し
+   ========================================================== */
+main p {
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+}
+
+main a.textlink {
+  text-underline-offset: 3px;
+}
+
+h1 {
+  position: relative;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #ead9de;
+  font-size: clamp(2.1rem, 5.9vw, 2.6rem);
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+h1:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 72px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #e50055 0%, #fb7698 100%);
+}
+
+h2 {
+  margin-top: 0.6rem;
+  margin-bottom: 2rem;
+  padding: 11px 14px 12px 18px;
+  border-bottom: 1px solid #f3c6d2;
+  background: linear-gradient(90deg, #fff3f7 0%, #ffffff 88%);
+  color: #2f2200;
+  font-size: clamp(1.8rem, 5vw, 2.1rem);
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+/* ==========================================================
+   マーカー
+   ========================================================== */
+.markyellow {
+  padding: 0 0.2em;
+  background: linear-gradient(transparent 58%, #ffe94a 58%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.markyellow .x-large {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(3rem, 9.4vw, 3.8rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================
+   記事内画像（1:1）
+   ========================================================== */
+main section > div {
+  max-width: 100%;
+}
+
+main section > div > img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0.4rem auto 1.2rem;
+  border-radius: 14px;
+  background: #fdf1e4;
+  box-shadow: 0 1px 2px rgba(74, 40, 30, 0.06), 0 8px 22px rgba(74, 40, 30, 0.12);
+}
+
+/* ==========================================================
+   口コミカード
+   ========================================================== */
+.review {
+  margin: 2.4rem 0 0;
+  padding: 0;
+}
+
+.review li {
+  margin-bottom: 3.6rem;
+  padding: 34px 18px 18px;
+  border: 1px solid #f5cfd9;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #fed3de, 0 10px 24px rgba(229, 0, 85, 0.07);
+}
+
+.review li:first-child {
+  margin-top: 2.6rem;
+}
+
+.review li .icon {
+  top: -22px;
+  left: -8px;
+  width: 60px;
+  height: 60px;
+  box-sizing: border-box;
+  border: 3px solid #ffffff;
+  background: linear-gradient(135deg, #ff8fab 0%, #f25c85 100%);
+  box-shadow: 0 4px 10px rgba(229, 0, 85, 0.25);
+}
+
+.review li > div {
+  width: 112px;
+  margin: 0 auto 14px;
+}
+
+.review li > div img {
+  width: 112px;
+  height: 112px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  box-sizing: border-box;
+  margin: 0;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #fdf1e4;
+  box-shadow: 0 0 0 2px #fbb4c6, 0 6px 14px rgba(74, 40, 30, 0.14);
+}
+
+.review li p {
+  line-height: 1.8;
+}
+
+.review li p.note-small {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px dotted #f3c6d2;
+  line-height: 1.5;
+}
+
+/* ==========================================================
+   価格枠（.offer-box）
+   ========================================================== */
+main a.offer-box {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 480px;
+  margin: 2.6rem auto 3.6rem;
+  padding: 0 14px 20px;
+  overflow: hidden;
+  border: 3px solid #b40d2b;
+  border-radius: 14px;
+  background: #ffffff linear-gradient(180deg, #ffffff 0%, #ffffff 55%, #fff3f5 100%);
+  box-shadow: 0 6px 0 #7d0a1f, 0 14px 24px rgba(180, 13, 43, 0.22);
+  color: #111111;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.6;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+main a.offer-box:after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 17px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #b40d2b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z'/%3E%3C/svg%3E") center / 20px auto no-repeat;
+  box-shadow: 0 2px 4px rgba(125, 10, 31, 0.3);
+  animation: diet4204-nudge 1.2s ease-in-out infinite;
+}
+
+.offer-box .offer-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 -14px 14px;
+  padding: 9px 8px 8px;
+  background: linear-gradient(180deg, #c9143a 0%, #b40d2b 100%);
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  text-indent: 0.18em;
+}
+
+.offer-box .offer-head:before,
+.offer-box .offer-head:after {
+  content: "";
+  flex: none;
+  width: 22px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.offer-box .offer-name {
+  display: block;
+  color: #2f2200;
+  font-size: clamp(1.5rem, 4.3vw, 1.8rem);
+  font-weight: bold;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.offer-box .offer-sub {
+  display: block;
+  margin-top: 8px;
+  color: #555555;
+  font-size: 1.4rem;
+}
+
+.offer-box .offer-price {
+  display: block;
+  margin: 4px 0 10px;
+  color: #b40d2b;
+  font-size: clamp(1.8rem, 5.2vw, 2.2rem);
+  font-weight: bold;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.offer-box .offer-price b {
+  display: inline-block;
+  margin: 0 0.04em;
+  padding: 0 0.04em;
+  background: linear-gradient(transparent 74%, #ffe94a 74%);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(6rem, 19vw, 8rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  vertical-align: -0.04em;
+  text-shadow: 0 2px 0 #ffffff, 0 4px 8px rgba(180, 13, 43, 0.18);
+}
+
+.offer-box .offer-price + .offer-sub {
+  display: inline-block;
+  margin-top: 0;
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #ffe94a;
+  color: #8a0a20;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+@media (hover: hover) {
+  main a.offer-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #7d0a1f, 0 18px 28px rgba(180, 13, 43, 0.26);
+  }
+}
+
+main a.offer-box:active {
+  transform: translateY(5px);
+  box-shadow: 0 1px 0 #7d0a1f, 0 4px 10px rgba(180, 13, 43, 0.2);
+}
+
+main a.offer-box:focus-visible {
+  outline: 3px solid #ffb400;
+  outline-offset: 3px;
+}
+
+/* ==========================================================
+   緑CTAボタン
+   ========================================================== */
+.button-box {
+  margin: 3.2rem 0 1.4rem;
+}
+
+.button-box .button.button-color-green {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 480px;
+  padding: 15px 12px 16px 34px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #7ed63a 0%, #52b30c 48%, #419f00 52%, #358a00 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -3px 0 rgba(0, 0, 0, 0.1), 0 6px 0 #2a7200, 0 14px 22px rgba(42, 114, 0, 0.3);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.button-box .button.button-color-green span {
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0;
+  text-shadow: 0 1px 2px rgba(20, 70, 0, 0.55);
+  text-wrap: balance;
+}
+
+.button-box .button.button-color-green span.copy {
+  margin-bottom: 2px;
+  color: #fffbc4;
+  font-size: clamp(1.05rem, 3.2vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.button-box .button.button-color-green span.title {
+  font-size: clamp(1.7rem, 5.6vw, 2.7rem);
+  line-height: 1.3;
+}
+
+.button-box .button.button-style01.button-color-green:before {
+  left: 6px;
+  margin-top: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.22);
+  background-size: 18px auto;
+  animation: diet4204-nudge 1.2s ease-in-out infinite;
+}
+
+.button-box .button.button-color-green:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.38) 50%, rgba(255, 255, 255, 0) 100%);
+  transform: translateX(-160%) skewX(-20deg);
+  animation: diet4204-sheen 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .button-box .button.button-color-green:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -3px 0 rgba(0, 0, 0, 0.1), 0 8px 0 #2a7200, 0 18px 26px rgba(42, 114, 0, 0.34);
+  }
+}
+
+.button-box .button.button-color-green:active {
+  transform: translateY(5px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -3px 0 rgba(0, 0, 0, 0.1), 0 1px 0 #2a7200, 0 4px 8px rgba(42, 114, 0, 0.25);
+}
+
+.button-box .button.button-color-green:focus-visible {
+  outline: 3px solid #ffb400;
+  outline-offset: 3px;
+}
+
+@media screen and (min-width: 480px) {
+  .button-box .button.button-color-green {
+    padding: 16px 40px 17px;
+  }
+
+  .button-box .button.button-style01.button-color-green:before {
+    left: 10px;
+  }
+}
+
+@keyframes diet4204-nudge {
+  0%, 100% {
+    transform: translateX(-3px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes diet4204-sheen {
+  0%, 62% {
+    transform: translateX(-160%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(420%) skewX(-20deg);
+  }
+}
+
+/* ==========================================================
+   ライター紹介
+   ========================================================== */
+.writer-box {
+  margin-top: 40px;
+  margin-bottom: 0.6rem;
+  padding: 20px 18px;
+  border: 1px solid #f6d5de;
+  border-radius: 14px;
+  background: #fff8fa;
+}
+
+.writer-box .heart-text {
+  margin-bottom: 1.2rem;
+  font-size: 1.7rem;
+  line-height: 1.5;
+}
+
+.writer-box .col {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.writer-box .col:after {
+  display: none;
+}
+
+.writer-box .col .pic-area {
+  float: none;
+  flex: none;
+  width: 84px;
+  margin-right: 0;
+}
+
+.writer-box .col .pic-area img {
+  width: 84px;
+  height: 84px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  box-sizing: border-box;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 2px #fbb4c6, 0 4px 10px rgba(74, 40, 30, 0.12);
+}
+
+.writer-box .col .text-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.writer-box .col .text-area p {
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+/* ==========================================================
+   動きを抑える設定への配慮
+   ========================================================== */
+@media (prefers-reduced-motion: reduce) {
+  main a.offer-box,
+  .button-box .button.button-color-green {
+    transition: none;
+  }
+
+  main a.offer-box:after,
+  .button-box .button.button-style01.button-color-green:before,
+  .button-box .button.button-color-green:after {
+    animation: none;
+  }
+}

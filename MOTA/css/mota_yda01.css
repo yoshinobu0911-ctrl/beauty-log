@@ -1,0 +1,109 @@
+/* MOTA 記事LP mota_yda01（YDA用）のスタイル */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-size: 17px; background-color: #F4F4F4; font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Arial, sans-serif; word-wrap: break-word; }
+@media screen and (min-width: 920px) { body { width: 620px; margin: 0 auto; } }
+b, strong { font-weight: 700; }
+.article-body { position: relative; font-size: 17px; line-height: 1.8; padding: 15px 20px; background-color: #ffffff; color: #000; }
+.article-body img { display: block; max-width: 100%; height: auto; margin: 20px auto; }
+.article-body a { text-decoration: underline; color: #4682b4; }
+.mk21 { font-size: 21px; background-color: rgb(255, 255, 0); }
+.rd19 { font-size: 19px; color: rgb(240, 102, 102); }
+.note { font-size: 10px; line-height: 1.6; color: #A9A9A9; }
+.pr { text-align: right; font-size: 10px; color: #A9A9A9; margin-top: 4px; }
+.foot { text-align: right; font-size: 10px; line-height: 1.7; color: rgb(83, 82, 82); margin-top: 20px; }
+
+/* 見出し（ファーストビュー） */
+.title-wrap { width: 600px; max-width: 100%; margin: 0 auto; display: flex; flex-direction: column; text-align: center; font-weight: 700; }
+.title-top { font-size: 30px; line-height: 1.2; color: #000; background-color: #ffd900; padding: 8px 10px 12px; }
+.title-bottom { position: relative; font-size: 26px; line-height: 1.5; color: #000; background-color: #fff; background-image: repeating-linear-gradient(135deg, transparent, transparent 10px, #ffffef 10px, #ffffef 20px); padding: 32px 10px; }
+.title-text { display: block; }
+.txt-main { font-size: 40px; }
+.title-bottom .balloon { display: inline-block; color: #fff; background-color: #e95295; position: absolute; top: -5px; right: 0; font-size: 20px; line-height: 1.2; padding: 10px 20px; border-radius: 50px; transform: rotate(10deg); z-index: 1; }
+.title-bottom .balloon::before { content: ""; position: absolute; width: 0; height: 0; left: 45%; bottom: -10px; border-style: solid; border-color: transparent transparent transparent #e95295; border-width: 10px 0 10px 17.32px; }
+.txt-border-white { text-shadow: 3px 3px 3px #fff, -3px -3px 3px #fff, -3px 3px 3px #fff, 3px -3px 3px #fff, 3px 0 3px #fff, -3px 0 3px #fff, 0 3px 3px #fff, 0 -3px 3px #fff; }
+.txt-border-pink { color: #fff; text-shadow: 3px 3px 3px #e95295, -3px -3px 3px #e95295, -3px 3px 3px #e95295, 3px -3px 3px #e95295, 3px 0 3px #e95295, -3px 0 3px #e95295, 0 3px 3px #e95295, 0 -3px 3px #e95295; }
+.txt-marker { background: linear-gradient(transparent 50%, #ffea00 50%); }
+@media screen and (max-width: 600px) {
+  .title-top { font-size: min(30px, 6.8vw); }
+  .title-bottom { font-size: min(26px, 6.6vw); padding: 30px 10px 8px; }
+  .title-bottom .balloon { top: -15px; font-size: 16px; padding: 5px 10px; }
+}
+
+/* 動く画像（元記事の gif と同じ切り替わり） */
+.fv { position: relative; margin: 8px auto 6px; max-width: 550px; }
+.article-body .fv img { margin: 0; width: 100%; }
+.article-body .fv .burst { position: absolute; right: 1%; bottom: 3%; width: 58%; animation: burst 1.6s steps(1) infinite; }
+@keyframes burst { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(1.05) rotate(-2deg); } }
+.flip { position: relative; }
+.article-body .flip img { margin: 0; width: 100%; }
+.article-body .flip .flip-b { position: absolute; inset: 0; animation: flip 2s steps(1) infinite; }
+@keyframes flip { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+
+/* 見出し h2 */
+h2 { font-size: 1.3em; border-bottom: 1px solid #999; border-left: 6px solid #1e90ff; line-height: 1.4; font-weight: bold; letter-spacing: 0.05em; padding: 0 0 10px 15px; margin: 30px 0; }
+
+/* 点線 */
+.dot { height: 50px; position: relative; border: none; margin: 0; }
+.dot::before { content: ""; position: absolute; width: 100%; top: 50%; left: 0; border-top: 1px dotted #76a6d4; }
+
+/* 吹き出し */
+.balloon-wrap { width: 100%; margin: 1.5em 0; overflow: hidden; display: flex; }
+.balloon-wrap.is-right { flex-direction: row-reverse; }
+.faceicon { flex: 0 0 55px; }
+.article-body .faceicon img { width: 55px; max-width: 55px; height: 55px; margin: 0; object-fit: cover; border: solid 3px #d7ebfe; border-radius: 50%; }
+.faceicon .name { font-size: 10px; color: #808080; text-align: center; }
+.says { position: relative; margin: 0 0 0 20px; padding: 10px; border-radius: 10pt; border: 3px solid #d7ebfe; background: #fff; }
+.says p { margin: 0; letter-spacing: -0.01em; }
+.says::before { content: ""; position: absolute; top: 24px; left: -20px; margin-top: -10px; border: 10px solid transparent; border-right-color: #fff; z-index: 2; }
+.says::after { content: ""; position: absolute; top: 24px; left: -28px; margin-top: -14px; border: 14px solid transparent; border-right-color: #d7ebfe; z-index: 1; }
+.is-right .says { margin: 0 20px 0 0; }
+.is-right .says::before { left: auto; right: -20px; border-color: transparent transparent transparent #fff; }
+.is-right .says::after { left: auto; right: -28px; border-color: transparent transparent transparent #d7ebfe; }
+
+/* クチコミ */
+.voice-top { display: flex; gap: 14px; }
+.voice-pic { flex: 0 0 84px; }
+.article-body .voice-pic img { width: 84px; height: 84px; margin: 0; object-fit: cover; }
+.voice-body { flex: 1; min-width: 0; }
+.voice-title { font-size: 15px; font-weight: 700; color: #0068b6; line-height: 1.5; }
+.voice-title span { background: linear-gradient(transparent 62%, #ffff3c 62%); }
+.voice-text { font-size: 14px; line-height: 1.65; margin-top: 5px; }
+.voice-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; line-height: 1.4; }
+.voice-tags span { border: 1px solid #0068b6; border-radius: 6px; font-size: 11px; padding: 2px 6px; white-space: nowrap; }
+.voice-tags b { font-weight: 400; color: #0068b6; margin-left: 6px; }
+.voice-head { background: #006fb8; color: #fff24a; text-align: center; font-size: 15px; font-weight: 700; border-radius: 7px; padding: 5px 0; margin: 14px 0; }
+.voice-data { display: flex; align-items: center; margin-bottom: 12px; line-height: 1.3; }
+.voice-data em { font-style: normal; font-weight: 700; white-space: nowrap; }
+.voice-data small { font-size: 11px; }
+.voice-bars { flex: 1; border-right: 2px solid #2f86c6; padding-right: 10px; }
+.bar { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; height: 32px; }
+.bar span { display: block; height: 20px; line-height: 20px; font-size: 11px; font-weight: 700; padding-left: 5px; border-radius: 0 4px 4px 0; white-space: nowrap; min-width: 52px; }
+.bar em { font-size: 17px; min-width: 54px; text-align: right; }
+.b1 { background: #e60012; color: #fff; }
+.b2 { background: #d3ecfa; }
+.red { color: #e60012; }
+.voice-num { flex: 1; padding-left: 10px; }
+.voice-num > div { display: flex; justify-content: space-between; align-items: baseline; }
+.voice-num span { font-size: 12px; font-weight: 700; white-space: nowrap; }
+.voice-num em { font-size: 22px; }
+.voice-num .big { font-size: 32px; line-height: 1.15; }
+.voice-num .big small { font-size: 15px; }
+.voice-num .arrow { justify-content: center; font-size: 11px; line-height: 1; }
+
+/* 大変ポイント */
+.box-wrap { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1em; font-size: 16px; line-height: 1.5; }
+.box-item { border: solid 5px #1f76e6; }
+.box-title { background-color: #1f76e6; color: #fff; text-align: center; padding: 0.5em 0; font-size: 1.2em; font-weight: 600; }
+.article-body .box-image img { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; margin: 10px auto; }
+.box-text { padding: 0.4em 1em 1em; text-align: justify; }
+@media (max-width: 560px) { .box-wrap { font-size: 3.4vw; gap: 10px; } .box-text { padding: 0.2em 0.8em 0.9em; } }
+
+/* MOTAの特徴 */
+.feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: #ffffec; padding: 8px; margin: 20px 0 8px; }
+.feat-item { background: #fff; border-radius: 8px; box-shadow: 2px 3px 6px rgba(0, 0, 0, .18); padding: 10px; }
+.feat-title { background: #006fb8; color: #fff; border-radius: 7px; text-align: center; font-weight: 700; font-size: 12px; line-height: 1.35; min-height: 2.9em; display: flex; align-items: center; justify-content: center; padding: 3px 4px; }
+.article-body .feat-item img { margin: 10px auto 6px; width: 100%; }
+.feat-text { font-size: 13px; line-height: 1.5; }
+@media (max-width: 560px) { .feat { grid-template-columns: repeat(2, 1fr); } .feat-title { font-size: 12.5px; } }
+@media (prefers-reduced-motion: reduce) { .article-body .fv .burst, .article-body .flip .flip-b { animation: none; } .article-body .flip .flip-b { opacity: 1; } }

@@ -40,7 +40,12 @@ ytag({"type":"ycl_cookie", "config":{"ycl_use_non_cookie_storage":true}});
   .offer-box .offer-price { display: block; font-weight: bold; color: #b40d2b; }
   .offer-box .offer-price b { font-size: 2.2em; }
   .offer-box .offer-sub { display: block; font-size: 15px; }
-  body .article-body a.cta-btn { display: block; margin: 24px 0; padding: 12px 10px 14px; border-radius: 10px; background: #1f9d4d; box-shadow: 0 5px 0 #14733a; color: #fff; text-align: center; text-decoration: none; line-height: 1.5; }
+  body .article-body a.cta-btn { position: relative; overflow: hidden; display: block; margin: 24px 0; padding: 12px 36px 14px 28px; border-radius: 10px; background: linear-gradient(to bottom, #ffa04a 0%, #ff8a2a 49%, #ff6f0f 50%, #f25f00 100%); box-shadow: 0 4px 0 #bd4a00, 0 8px 14px rgba(0, 0, 0, 0.22); color: #fff; text-align: center; text-decoration: none; line-height: 1.5; text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.35); }
+  body .article-body a.cta-btn::before { content: ""; position: absolute; top: 50%; right: 10px; width: 24px; height: 24px; margin-top: -12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z'/%3E%3C/svg%3E") center / 100% auto no-repeat; animation: cta-arrow 1s ease-in-out infinite; }
+  body .article-body a.cta-btn::after { content: ""; position: absolute; top: -50%; left: -60%; width: 35%; height: 200%; background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.45) 50%, rgba(255, 255, 255, 0) 100%); transform: rotate(25deg); animation: cta-shine 3.2s ease-in-out infinite; pointer-events: none; }
+  @keyframes cta-arrow { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  @keyframes cta-shine { 0% { left: -60%; } 35%, 100% { left: 130%; } }
+  @media (prefers-reduced-motion: reduce) { body .article-body a.cta-btn::before, body .article-body a.cta-btn::after { animation: none; } body .article-body a.cta-btn::after { display: none; } }
   .cta-btn .cta-copy { display: block; font-size: 14px; font-weight: bold; }
   .cta-btn .cta-title { display: block; font-size: 21px; font-weight: bold; }
 </style>

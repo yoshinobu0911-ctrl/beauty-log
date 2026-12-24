@@ -50,6 +50,21 @@ ytag({
   .henkin img { width: 100%; display: block; }
   .henkin .henkin__label { position: absolute; left: 8.9%; top: 22.2%; width: 73.3%; }
 </style>
+<!-- [BYY] CTA の A/B テスト：a=従来のCTA／b=新しいCTA（半々に出し分け。同じ人には同じ方を出す。確認用に ?ab=a ?ab=b） -->
+<script>
+(function () {
+  var k = 'ab_cta_202612', v, q;
+  try { v = localStorage.getItem(k); } catch (e) {}
+  if (v !== 'a' && v !== 'b') {
+    v = Math.random() < 0.5 ? 'a' : 'b';
+    try { localStorage.setItem(k, v); } catch (e) {}
+  }
+  q = /[?&]ab=([ab])(&|$)/.exec(location.search);
+  if (q) v = q[1];
+  document.documentElement.setAttribute('data-ab', v);
+})();
+</script>
+<style>.ab-b{display:none}html[data-ab="b"] .ab-a{display:none}html[data-ab="b"] .ab-b{display:block}.ab-b img{display:block;width:100%;height:auto}</style>
 </head>
 
 <body>
@@ -226,7 +241,8 @@ ytag({
         <strong class="markyellow"><b class="red x-large">1,680</b><b class="red">円（送料無料）</b></strong></p>
       <!-- 元の記事の「販売個数の制限はあるらしいですが」は、この商品のキャンペーンにない条件なので外した（yda01 と同じ扱い） -->
       <p><b class="big red">半額以下の約77％OFF</b>で試せるそうです！</p>
-      <div><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank"><img src="../img/cbserum_yda01/cb_coupon.png" alt="通常価格7,480円が初回1,680円（税込）"></a></div>
+      <div class="ab-a"><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank"><img src="../img/cbserum_yda01/cb_coupon.png" alt="通常価格7,480円が初回1,680円（税込）"></a></div>
+<div class="ab-b"><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank"><img src="../img/cbserum_yda01/cb_cta_coupon.png" width="1440" height="868" loading="lazy" alt="5,800円クーポン利用で7,480円が1,680円（税込）"></a></div>
       <div><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank"><img src="../img/4248esella/img_30.jpg" alt="約半額で始める"></a></div>
       <br>
       <p>正直、通常価格で買った私としては、<br>
@@ -245,12 +261,13 @@ ytag({
       <br>
       <p>最近SNSでも話題になってますし、<br>
         気になる方は早めに試してみてくださいね！</p>
-      <div class="button-box">
+      <div class="button-box ab-a">
         <a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank" class="button button-style01 button-color-green">
           <span class="copy">クリスタブライトセラムが77％OFFで試せる！</span>
           <span class="title">特別キャンペーンはこちら</span>
         </a>
       </div>
+<div class="button-box ab-b"><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" rel="nofollow noopener noreferrer" target="_blank"><img src="../img/cbserum_yda01/cb_cta_coupon.png" width="1440" height="868" loading="lazy" alt="5,800円クーポン利用で7,480円が1,680円（税込）"></a></div>
       <br>
       <p class="right mb0"><b><a href="https://rcv.monkey-ads.com/api/click?id=9a54cae292579c08801021a03f2f1a620dfca51ac6cfa30ae9769cf170f4c9ea&amp;mktag=yda02_claude" target="_blank" rel="nofollow noopener noreferrer" class="textlink">&gt;&gt;特別キャンペーンはこちら</a></b></p>
     </section>
@@ -276,6 +293,20 @@ ytag({
     </div>
   </footer>
 </div>
-<script async src="https://adaffi-heatmap.adaffi-heatmap.workers.dev/hm.js" data-lp="CrystaBright-cbserum_yda02_claude" data-ver="v1"></script>
+<script>
+(function (d) {
+  var v = d.documentElement.getAttribute('data-ab') || 'a';
+  // b は MONKEY で成果を分けるため、mktag の末尾に _button_test を付ける
+  if (v === 'b') [].forEach.call(d.querySelectorAll('a[href*="rcv.monkey-ads.com"]'), function (a) {
+    a.href = a.href.replace(/(mktag=[A-Za-z0-9_]+)/, '$1_button_test');
+  });
+  var s = d.createElement('script');
+  s.async = true;
+  s.src = 'https://adaffi-heatmap.adaffi-heatmap.workers.dev/hm.js';
+  s.setAttribute('data-lp', 'CrystaBright-cbserum_yda02_claude');
+  s.setAttribute('data-ver', v === 'b' ? 'button_test' : 'button_now');
+  d.body.appendChild(s);
+})(document);
+</script>
 </body>
 </html>

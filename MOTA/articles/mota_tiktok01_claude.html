@@ -12,8 +12,13 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
 
   ttq.load('DCGDTTBC77UDL63HCMG0');
+  ttq.load('DCN1KMRC77U9T6PGHCMG');
   ttq.page();
 }(window, document, 'ttq');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="rcv.monkey-ads.com/api/click"]');
+  if (a) ttq.instance('DCN1KMRC77U9T6PGHCMG').track('Contact');
+}, true);
 </script>
 <!-- TikTok Pixel Code End -->
 <!-- [BYY] /TikTok広告 -->

@@ -6,8 +6,8 @@
   width: 100%;
   box-sizing: border-box;
   padding: 9px 0;
-  border-top: #fb7698 2px solid;
-  background: linear-gradient(to right, #f3ebee 0%, #fff 25%, #fff 75%, #f3ebee 100%);
+  border-top: #b8328f 2px solid;
+  background: linear-gradient(to right, #f1eaf5 0%, #fff 25%, #fff 75%, #f1eaf5 100%);
   box-shadow: 0 1px 16px rgba(0, 0, 0, 0.34);
   opacity: 0.8;
   text-align: center;
@@ -16,7 +16,7 @@
 .site-header .logo a {
   display: inline-block;
   padding: 2px 10px;
-  color: #e50055;
+  color: #b8328f;
   font-family: 'Buenard', Georgia, serif;
   font-size: 22px;
   font-weight: bold;
@@ -29,14 +29,14 @@
   background: none;
 }
 main { padding-top: 50px; overflow: hidden; } /* ボタンの光る輪が画面の横へはみ出さないように */
-.site-footer { color: #fff; background-color: #f597b8; }
+.site-footer { color: #fff; background-color: #a9569f; }
 .site-footer .site-footer-inner { padding: 15px 5.333%; text-align: right; }
 .site-footer .copyright { font-size: 10px; }
 .site-footer .site-footer-inner a { display: inline-block; margin: 0 0 6px 12px; color: #fff; font-size: 11px; }
 
 /* ===== 元ファイルが無い画像の枠 ===== */
-.repro-missing { display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 110px; margin-bottom: 1rem; padding: 10px; border: 2px dashed #f3b5c7; border-radius: 6px; background: #fff8fa; color: #845c6b; font-size: 11px; font-weight: normal; line-height: 1.5; text-align: center; text-decoration: none; word-break: break-all; }
-.repro-missing b { color: #c2577a; font-size: 12px; }
+.repro-missing { display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 110px; margin-bottom: 1rem; padding: 10px; border: 2px dashed #dcb3e2; border-radius: 6px; background: #fcf7fd; color: #6f5080; font-size: 11px; font-weight: normal; line-height: 1.5; text-align: center; text-decoration: none; word-break: break-all; }
+.repro-missing b { color: #9a2a83; font-size: 12px; }
 .pic-area .repro-missing { min-height: 80px; }
 
 /* ===== 横に送る写真（スライダー）は、見比べやすいように並べて出す ===== */
